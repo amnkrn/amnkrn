@@ -1,27 +1,97 @@
-# Hi, I'm Aman Karn
+# Hi, I'm Aman Karn 👋
 
-**Python backend engineer | Data integration | Learning data engineering**
+### Python Backend Engineer | Odoo Developer | Data Integration
 
-I'm a Python backend engineer and Odoo developer with 3+ years of experience building backend solutions, ERP integrations and API-driven applications. I'm currently learning data engineering and plan to transition into the field.
+🌐 [Portfolio](https://amankarn.in/) · 💼 [LinkedIn](https://www.linkedin.com/in/amnkrn/)
 
-## Experience I bring
+I'm a Python Backend Engineer with **3+ years of experience** building backend applications, ERP solutions, and API-driven integrations.
 
-I've built and maintained Odoo connectors for CRM, BI, e-commerce and data warehouse platforms, including HubSpot, Zoho CRM, Snowflake and BigQuery. My work has included REST and JSON-RPC integrations, schema mapping and data synchronization, as well as custom Odoo modules, migrations and production support.
+My experience includes developing and maintaining Odoo connectors, integrating third-party platforms, building data synchronization workflows, and working with relational databases.
 
-## Tools
+Currently, I'm expanding my expertise in **Data Engineering**, focusing on building scalable data pipelines, processing large datasets, and developing reliable data-driven systems.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-555555?style=for-the-badge) ![JSON-RPC](https://img.shields.io/badge/JSON--RPC-555555?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+---
 
-### Data platforms I've integrated with
+## 💼 Professional Experience
 
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+- Developed and maintained Odoo integrations with platforms such as **HubSpot, Zoho CRM, and other business applications**.
+- Built data export and integration workflows involving **Snowflake and Google BigQuery**.
+- Developed REST API and JSON-RPC integrations with third-party applications.
+- Worked on data mapping, synchronization, transformation, and error handling.
+- Developed custom Odoo modules and handled version migrations.
+- Worked with PostgreSQL for database operations, queries, and backend data management.
+- Deployed Python applications using Docker, Linux, and Nginx.
 
-## Projects
+---
 
-[BookStore](https://github.com/amnkrn/BookStore) — a Django and Django REST Framework project.
+## 🛠️ Technical Skills
 
-[python_projects](https://github.com/amnkrn/python_projects) — small Python projects, including an income calculator and expense splitter.
+**Programming Languages & Backend**
 
-## Connect
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
 
-[LinkedIn](https://www.linkedin.com/in/amnkrn/)
+**Databases & Data Platforms**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+
+**APIs & Integration**
+
+![REST API](https://img.shields.io/badge/REST_API-555555?style=flat-square)
+![JSON-RPC](https://img.shields.io/badge/JSON--RPC-555555?style=flat-square)
+![ETL](https://img.shields.io/badge/ETL-555555?style=flat-square)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+---
+
+## 📚 Currently Learning
+
+Exploring Data Engineering concepts and technologies:
+
+- Advanced Python and SQL
+- ETL / ELT pipeline development
+- Apache Spark and PySpark
+- Azure Data Factory
+- Azure Databricks
+- Data Warehousing and Data Modelling
+- Delta Lake and Medallion Architecture
+
+**Goal:** Build scalable, reliable, and production-ready data engineering solutions.
+
+---
+
+## 🚀 Featured Projects
+
+Check out my repositories for projects related to:
+
+- Python Backend Development
+- Odoo Customization & Integrations
+- REST API Development
+- Data Integration & Automation
+- Cloud Deployment & DevOps
+
+---
+
+## 🤝 Let's Connect
+
+I'm open to opportunities in **Python Backend Development, Odoo Development, and Data Engineering**.
+
+- 🌍 **Portfolio:** [amankarn.in](https://amankarn.in/)
+- 💼 **LinkedIn:** [linkedin.com/in/amnkrn](https://www.linkedin.com/in/amnkrn/)
+- 💻 **GitHub:** [github.com](https://github.com/)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*"Building backend systems today, engineering data solutions tomorrow."*
